@@ -6,7 +6,7 @@
     "types": "dist/index.d.ts",
     "dependencies": {
         "@ai16z/eliza": "workspace:*",
-        "glob": "11.0.0",
+        "glob": "11.1.0",
         "agent-twitter-client": "0.0.13"
     },
     "devDependencies": {
